@@ -108,15 +108,15 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--green);outline-offs
 .allyear .list .ficha.compost{--s:var(--green)}
 
 /* o que semear e plantar */
-.sow{background:var(--s-soft);border-radius:18px;padding:16px 18px;display:grid;gap:11px;margin-bottom:18px}
-.sow h3,.fichas .sow h3{font-size:1.35rem;color:var(--s);margin:0}
+.sow{background:var(--panel);border-radius:14px;padding:14px;display:grid;gap:11px}
+.sow h3{font-size:1.15rem;color:var(--s);margin:0}
 .sow .comp{margin:2px 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:.92rem;line-height:1.35}
 .sow .comp span{flex:1 1 200px}
 .btncomp{background:var(--ink);color:var(--bg);border-radius:99px;padding:10px 18px;font-weight:700;font-size:1rem;text-decoration:none;white-space:nowrap}
 .sow .row{display:grid;gap:5px}
 .sow .row>b{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--s)}
 .crops{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:5px}
-.crops li{background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:2px 10px;font-size:.88rem;line-height:1.3;display:inline-flex;align-items:center;gap:5px}
+.crops li{background:var(--s-soft);border:1px solid transparent;border-radius:99px;padding:2px 10px;font-size:.88rem;line-height:1.3;display:inline-flex;align-items:center;gap:5px}
 .crops li.alv::before,.sow .key i{content:"";width:8px;height:8px;border-radius:50%;background:var(--s);flex:none;display:inline-block}
 .sow .trad,.sow .key{margin:0;font-size:.85rem;color:var(--muted);line-height:1.4}
 .sow .trad b{color:var(--ink)}
@@ -399,13 +399,13 @@ function renderView(){
       <h2>${m.name}</h2>
       <p class="theme">${m.theme}</p>
       <ul class="tasks">${m.tasks.map(t=>`<li><span class="ic" aria-hidden="true">${t[0]}</span><b>${t[1]}</b><span>${t[2]}</span></li>`).join("")}</ul>
+      ${sowBlock(m)}
       <div class="nav">
         <button type="button" id="prev" ${prev?"":"hidden"}>← ${prev?prev.name:""}</button>
         <button type="button" id="next" ${next?"":"hidden"}>${next?next.name:""} →</button>
       </div>
     </div>
     <div class="fichas">
-      ${sowBlock(m)}
       <h3>Fichas sugeridas <small>${ano? `${fitCount} de ${m.fichas.length} recomendadas para o ${ano}.º ano` : `${m.fichas.length} ${m.fichas.length===1?"ficha":"fichas"}`}</small></h3>
       <div class="list">${sorted.map(n=>fichaCard(n)).join("")}</div>
     </div>`;
