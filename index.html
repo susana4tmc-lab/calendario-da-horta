@@ -6,7 +6,7 @@
 <!-- Contagem de consultas: Vercel Web Analytics (sem cookies). Ativar em Vercel > projeto > Analytics > Enable. -->
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
-<title>Calendário da Horta</title>
+<title>Calendário do Mercado – Borda d’Água</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
@@ -108,8 +108,11 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--green);outline-offs
 .allyear .list .ficha.compost{--s:var(--green)}
 
 /* o que semear e plantar */
-.sow{border-top:1px dashed color-mix(in srgb,var(--s) 45%,transparent);padding-top:12px;display:grid;gap:9px}
-.sow h3{font-size:1.05rem;color:var(--s)}
+.sow{background:var(--s-soft);border-radius:18px;padding:16px 18px;display:grid;gap:11px;margin-bottom:18px}
+.sow h3,.fichas .sow h3{font-size:1.35rem;color:var(--s);margin:0}
+.sow .comp{margin:2px 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:.92rem;line-height:1.35}
+.sow .comp span{flex:1 1 200px}
+.btncomp{background:var(--ink);color:var(--bg);border-radius:99px;padding:10px 18px;font-weight:700;font-size:1rem;text-decoration:none;white-space:nowrap}
 .sow .row{display:grid;gap:5px}
 .sow .row>b{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--s)}
 .crops{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:5px}
@@ -157,7 +160,7 @@ footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);paddi
   <header class="top">
     <div class="brand">
       <span class="logo" role="img" aria-label="Logótipo do Mercado À Mão de Semear"></span>
-      <div><h1>Calendário da Horta</h1><p>O que fazer na horta e no mercado, mês a mês</p></div>
+      <div><h1>Calendário do Mercado – Borda d’Água</h1><p>O que fazer na horta e no mercado, mês a mês</p></div>
     </div>
     <div class="years" role="group" aria-label="Filtrar por ano de escolaridade">
       <span>Ano:</span>
@@ -187,6 +190,7 @@ footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);paddi
     <details>
       <summary>O que semear e plantar: fontes e diferenças entre regiões</summary>
       <p>Os meses de sementeira e plantação seguem o calendário das zonas do litoral de Portugal continental, do Minho a Setúbal e ao Vale do Tejo [1]. As notas de tradição vêm do Almanaque Borda d’Água [2] e do calendário anual da horta da Câmara Municipal de Guimarães [3]. A distinção entre o que se semeia em alvéolos e o que se semeia diretamente na terra segue as fichas técnicas do Projeto Horta na Escola [4] e o calendário [1].</p>
+      <p>Para as plantas do quadro «Quem se dá com quem» que não constam do calendário [1]: milho, borragem, capuchinha, funcho, alecrim e couve-roxa [5]; calêndula [6]; rúcula [7]; nabo [8]; batata-doce [9]; morangueiro e feijão [2]. Na couve-roxa os meses variam com a variedade: umas semeiam-se de fevereiro a maio, outras de maio a agosto [5].</p>
       <h4>Ajustar à sua região</h4>
       <ul>
         <li><b>Interior norte e serras</b> (Vila Real, Bragança, Guarda, Viseu): as culturas de verão atrasam cerca de um mês. Tomate, pimento e beringela semeiam-se em março e abril e plantam-se da segunda quinzena de maio a junho; curgete, pepino, abóbora e feijão-verde semeiam-se da segunda quinzena de maio a junho; o alho planta-se em outubro e novembro [1].</li>
@@ -200,8 +204,13 @@ footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);paddi
         <li>Hortas Biológicas. (2018, dezembro; atualizado em 2025). <i>Almanaque Borda d’Água: Calendário agrícola</i>. Hortas Biológicas. Resumo das indicações do Almanaque Borda d’Água (Editorial Minerva). <a href="https://www.hortasbiologicas.pt/calendario-borda/" target="_blank" rel="noopener">https://www.hortasbiologicas.pt/calendario-borda/</a></li>
         <li>Câmara Municipal de Guimarães. (s.d.). <i>Calendarização anual: Calendário anual da horta</i>. Câmara Municipal de Guimarães. <a href="https://www.cm-guimaraes.pt/cmguimaraes/uploads/writer_file/document/4163/CALEND_RIO_ANUAL_HORTA.pdf" target="_blank" rel="noopener">https://www.cm-guimaraes.pt/cmguimaraes/uploads/writer_file/document/4163/CALEND_RIO_ANUAL_HORTA.pdf</a></li>
         <li>Rau, P. (técnico responsável). (s.d.). <i>Projeto Horta na Escola: Fichas técnicas de apoio ao cultivo</i> (Ficha Técnica 02, Calendário hortícola, e Ficha Técnica 03). Câmara Municipal de Lisboa. <a href="https://informacoeseservicos.lisboa.pt/fileadmin/informacoes_servicos/pedidos/ambiente/14_Fichas_Tecnicas_apoio_cultivo.pdf" target="_blank" rel="noopener">https://informacoeseservicos.lisboa.pt/fileadmin/informacoes_servicos/pedidos/ambiente/14_Fichas_Tecnicas_apoio_cultivo.pdf</a></li>
+        <li>Plantar Portugal. (s.d.). <i>Sementes biológicas, hortícolas e aromáticas</i> (páginas de cada semente, com os meses de sementeira). <a href="https://www.plantarportugal.org/sementes-biologicas/funcho" target="_blank" rel="noopener">https://www.plantarportugal.org/sementes-biologicas/funcho</a></li>
+        <li>Hortas Biológicas. (2026). <i>Cultivar calêndula na horta biológica</i>. <a href="https://www.hortasbiologicas.pt/cultivar-calendula/" target="_blank" rel="noopener">https://www.hortasbiologicas.pt/cultivar-calendula/</a></li>
+        <li>Agente Agrícola. (s.d.). <i>Como semear rúcula em Portugal</i>. <a href="https://agenteagricola.pt/cultivo/rucula" target="_blank" rel="noopener">https://agenteagricola.pt/cultivo/rucula</a></li>
+        <li>Hortas Urbanas de Setúbal. (s.d.). <i>Manual de horticultura: criação de uma horta biológica</i> (Quadro 4). <a href="https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/smasac/2019/susan/Manual-Hortas-Setubal.pdf" target="_blank" rel="noopener">https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/smasac/2019/susan/Manual-Hortas-Setubal.pdf</a></li>
+        <li>McKay, P. (s.d.). <i>Sweet potatoes</i>. Portugal Resident. <a href="https://www.portugalresident.com/pt/sweet-potatoes/" target="_blank" rel="noopener">https://www.portugalresident.com/pt/sweet-potatoes/</a></li>
       </ol>
-      <p>Endereços consultados em outubro de 2026.</p>
+      <p>Endereços consultados em outubro e dezembro de 2026.</p>
     </details>
   </section>
 
@@ -226,34 +235,37 @@ const CROPS = {
   cenoura:{n:"cenoura"}, beterraba:{n:"beterraba"}, rabanete:{n:"rabanete"},
   cebola:{n:"cebola",alv:1}, alhofr:{n:"alho-francês",alv:1}, salsa:{n:"salsa"}, coentros:{n:"coentros"},
   manjericao:{n:"manjericão",alv:1},
+  milho:{n:"milho"}, feijaoseco:{n:"feijão"}, nabo:{n:"nabo"}, rucula:{n:"rúcula"}, couveroxa:{n:"couve-roxa",alv:1},
+  funcho:{n:"funcho"}, alecrim:{n:"alecrim"}, calendula:{n:"calêndula"}, capuchinha:{n:"capuchinha"}, borragem:{n:"borragem"},
+  morango:{n:"morangueiro"}, batatadoce:{n:"batata-doce"},
   alho:{n:"alho (dentes)"}, batata:{n:"batata (batata-semente)"}
 };
 const SOW = {
-  setembro:{s:["alface","espinafre","acelga","rabanete","cebola","salsa","coentros"],
-            p:["couve","brocolos","alface","acelga"],
+  setembro:{s:["alface","espinafre","acelga","rabanete","cebola","salsa","coentros","nabo","rucula","funcho","calendula"],
+            p:["couve","brocolos","alface","acelga","morango"],
             trad:"<b>Tradição:</b> semear nabos e nabiças e, com as primeiras chuvas, plantar morangueiros [2, 3]."},
-  outubro:{s:["ervilha","fava","espinafre","alface","rabanete","cebola","salsa","coentros"],
-           p:["alface","acelga","alho"],
+  outubro:{s:["ervilha","fava","espinafre","alface","rabanete","cebola","salsa","coentros","rucula","calendula"],
+           p:["alface","acelga","alho","morango"],
            trad:"<b>Tradição:</b> no fim do mês plantam-se morangueiros e couves de primavera [2]."},
-  novembro:{s:["ervilha","fava","espinafre","alface","rabanete","coentros"],
+  novembro:{s:["ervilha","fava","espinafre","alface","rabanete","coentros","calendula"],
             p:["alface","cebola","alho"],
             trad:"<b>Tradição:</b> semear tremoço e nabo [3]."},
   dezembro:{s:["ervilha","fava","espinafre"], p:["alface","cebola","alho"]},
-  janeiro:{s:["ervilha","espinafre"], p:["cebola"],
+  janeiro:{s:["ervilha","espinafre","nabo"], p:["cebola"],
            trad:"Mês de pouca sementeira ao ar livre: bom para planear e preparar os alvéolos de fevereiro."},
-  fevereiro:{s:["tomate","pimento","beringela","ervilha","espinafre","alface","acelga","cenoura","beterraba","rabanete","alhofr","salsa","coentros"],
+  fevereiro:{s:["tomate","pimento","beringela","ervilha","espinafre","alface","acelga","cenoura","beterraba","rabanete","alhofr","salsa","coentros","nabo","rucula","couveroxa","calendula","borragem"],
              p:["batata","cebola"],
              trad:"Tomate, pimento e beringela semeiam-se em alvéolos num lugar abrigado do frio."},
-  marco:{s:["tomate","pimento","beringela","ervilha","espinafre","alface","acelga","cenoura","beterraba","rabanete","alhofr","salsa","coentros","manjericao"],
+  marco:{s:["tomate","pimento","beringela","ervilha","espinafre","alface","acelga","cenoura","beterraba","rabanete","alhofr","salsa","coentros","manjericao","nabo","rucula","couveroxa","alecrim","calendula","capuchinha","borragem"],
          p:["alface","acelga","batata"]},
-  abril:{s:["curgete","pepino","abobora","feijao","alface","acelga","cenoura","beterraba","rabanete","alhofr","salsa","coentros","manjericao"],
-         p:["tomate","pimento","beringela","batata","alface","acelga"],
+  abril:{s:["curgete","pepino","abobora","feijao","alface","acelga","cenoura","beterraba","rabanete","alhofr","salsa","coentros","manjericao","milho","feijaoseco","nabo","rucula","couveroxa","alecrim","calendula","capuchinha","borragem"],
+         p:["tomate","pimento","beringela","batata","alface","acelga","morango"],
          trad:"Pimento e beringela plantam-se a partir da segunda quinzena, já sem risco de geada."},
-  maio:{s:["curgete","pepino","abobora","feijao","couve","brocolos","acelga","cenoura","beterraba","rabanete","alhofr","salsa","coentros","manjericao"],
-        p:["tomate","pimento","beringela","alface","acelga","alhofr","manjericao"]},
-  junho:{s:["curgete","pepino","abobora","feijao","couve","brocolos","cenoura","beterraba"],
-         p:["acelga","alhofr","manjericao"],
-         trad:"<b>Nas férias:</b> em julho semeiam-se curgete, feijão-verde, couve-galega, brócolos, cenoura e beterraba e plantam-se couve-galega, brócolos e alho-francês; em agosto semeiam-se alface, acelga, cenoura, beterraba e rabanete [1]."}
+  maio:{s:["curgete","pepino","abobora","feijao","couve","brocolos","acelga","cenoura","beterraba","rabanete","alhofr","salsa","coentros","manjericao","milho","feijaoseco","nabo","rucula","couveroxa","alecrim","capuchinha","borragem"],
+        p:["tomate","pimento","beringela","alface","acelga","alhofr","manjericao","batatadoce"]},
+  junho:{s:["curgete","pepino","abobora","feijao","couve","brocolos","cenoura","beterraba","milho","feijaoseco","nabo","couveroxa","funcho","alecrim","capuchinha","borragem"],
+         p:["acelga","alhofr","manjericao","batatadoce"],
+         trad:"<b>Nas férias:</b> em julho semeiam-se curgete, feijão-verde, couve-galega, brócolos, cenoura e beterraba e plantam-se couve-galega, brócolos e alho-francês; em agosto semeiam-se alface, acelga, cenoura, beterraba e rabanete [1]. Nos dois meses semeiam-se também feijão, nabo, couve-roxa e funcho; só em julho, alecrim e borragem; só em agosto, rúcula [2, 5, 7, 8]."}
 };
 
 const ALL=[1,2,3,4];
@@ -367,10 +379,11 @@ function cropList(keys,dot){
 function sowBlock(m){
   const d=SOW[m.k]; if(!d) return "";
   return `<div class="sow">
-        <h3>O que se pode semear e plantar</h3>
+        <h3>O que se planta em ${m.name.toLowerCase()}</h3>
         <div class="row"><b>🌱 Semear</b>${cropList(d.s,true)}</div>
         <div class="row"><b>🪴 Plantar</b>${cropList(d.p,false)}</div>
         ${d.trad?`<p class="trad">${d.trad}</p>`:""}
+        <p class="comp"><a class="btncomp" href="https://quem-se-da-com-quem.vercel.app" target="_blank" rel="noopener">Ver plantas companheiras ↗</a><span>Escolha uma planta deste mês e procure lá quem se dá com ela.</span></p>
         <p class="key"><i aria-hidden="true"></i> semear em alvéolos ou alfobre e plantar mais tarde (Ficha 26); as outras semeiam-se diretamente na terra. Datas para o litoral de Portugal continental: <a href="#referencias" data-refs>ver fontes e outras regiões</a>.</p>
       </div>`;
 }
@@ -386,13 +399,13 @@ function renderView(){
       <h2>${m.name}</h2>
       <p class="theme">${m.theme}</p>
       <ul class="tasks">${m.tasks.map(t=>`<li><span class="ic" aria-hidden="true">${t[0]}</span><b>${t[1]}</b><span>${t[2]}</span></li>`).join("")}</ul>
-      ${sowBlock(m)}
       <div class="nav">
         <button type="button" id="prev" ${prev?"":"hidden"}>← ${prev?prev.name:""}</button>
         <button type="button" id="next" ${next?"":"hidden"}>${next?next.name:""} →</button>
       </div>
     </div>
     <div class="fichas">
+      ${sowBlock(m)}
       <h3>Fichas sugeridas <small>${ano? `${fitCount} de ${m.fichas.length} recomendadas para o ${ano}.º ano` : `${m.fichas.length} ${m.fichas.length===1?"ficha":"fichas"}`}</small></h3>
       <div class="list">${sorted.map(n=>fichaCard(n)).join("")}</div>
     </div>`;
